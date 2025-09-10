@@ -38,7 +38,7 @@ Get
 - POST criar:
 
 
-POST https://localhost:5001/api/books
+POST 
  -H "Content-Type: application/json" -d '{
 "title":"Exemplo",
 "isbn":"1234567890",
@@ -53,7 +53,7 @@ POST https://localhost:5001/api/books
 
 - PUT atualizar pelo {id}:
 
-POST https://localhost:5001/api/books
+Post + id
  -H "Content-Type: application/json" -d '{
 "title":"Exemplo",
 "isbn":"1234567890",
@@ -66,8 +66,3 @@ POST https://localhost:5001/api/books
 }' -k
 
 
-- DELETE:
-
-
-DELETE https://localhost:5001/api/books/{id}
- -k
